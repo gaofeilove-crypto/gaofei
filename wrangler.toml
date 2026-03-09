@@ -1,0 +1,23 @@
+name = "memos-worker"
+compatibility_date = "2025-08-19"
+main = "src/index.js"
+[assets]
+directory = "./src/public"
+run_worker_first = [
+	"/api/*"
+]
+
+[[d1_databases]]
+binding = "DB"
+database_id = "4d47dc29-f8f8-41fb-874b-6f224891337a"
+database_name = "notes-db"
+
+[[kv_namespaces]]
+binding = "NOTES_KV"
+id = "8acee1396e204cbe832546e86af653e3"
+preview_id = ""
+
+[[r2_buckets]]
+binding = "NOTES_R2_BUCKET"
+bucket_name = "notes-r2-buckets"
+preview_bucket_name = "notes-files-preview"
